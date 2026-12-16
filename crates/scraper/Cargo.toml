@@ -1,0 +1,11 @@
+[package]
+name = "scraper"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+models.workspace = true
+db.workspace = true
+
+tokio.workspace = true
+playwright-rs.workspace = true
